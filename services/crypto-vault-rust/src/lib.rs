@@ -1,5 +1,6 @@
 pub mod hasher;
 pub mod merkle_proof;
+pub mod ownership_transfer;
 pub mod zkp_certificate;
 
 /// Fast WebAssembly-compatible image buffer dimension optimizer & perceptual hash
