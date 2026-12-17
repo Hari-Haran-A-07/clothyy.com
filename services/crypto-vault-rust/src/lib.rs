@@ -1,5 +1,6 @@
 pub mod hasher;
 pub mod merkle_proof;
+pub mod nfc_challenge;
 pub mod ownership_transfer;
 pub mod zkp_certificate;
 
