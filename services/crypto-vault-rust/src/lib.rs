@@ -1,3 +1,4 @@
+pub mod custody_chain;
 pub mod hasher;
 pub mod merkle_proof;
 pub mod nfc_challenge;
