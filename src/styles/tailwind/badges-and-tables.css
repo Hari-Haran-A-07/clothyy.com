@@ -1,0 +1,25 @@
+@layer components {
+  .badge-atelier-vip {
+    @apply inline-flex items-center gap-1.5 border border-amber-400/50 bg-neutral-950 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-200;
+  }
+
+  .badge-provenance-verified {
+    @apply inline-flex items-center gap-1.5 bg-emerald-50 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-emerald-800;
+  }
+
+  .badge-embargo-active {
+    @apply inline-flex items-center bg-amber-100 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-900;
+  }
+
+  .table-press-ledger {
+    @apply min-w-full divide-y divide-stone-200 text-left text-xs;
+  }
+
+  .table-press-head {
+    @apply bg-stone-50 text-[10px] font-semibold uppercase tracking-[0.2em] text-stone-500;
+  }
+
+  .table-press-row {
+    @apply transition-colors hover:bg-stone-50/80;
+  }
+}
