@@ -1,0 +1,22 @@
+@layer base {
+  :root {
+    --atelier-noir: #0a0a0a;
+    --atelier-obsidian: #141414;
+    --atelier-ivory: #f8f6f2;
+    --atelier-alabaster: #efece6;
+    --atelier-champagne: #d4af37;
+    --atelier-champagne-soft: #f3e5ab;
+    --atelier-stone: #78716c;
+    --atelier-border: rgba(28, 25, 23, 0.12);
+    --atelier-border-gold: rgba(212, 175, 55, 0.35);
+    --atelier-transition: 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  html {
+    @apply scroll-smooth bg-stone-50 text-neutral-950 antialiased selection:bg-amber-200 selection:text-neutral-950;
+  }
+
+  body {
+    @apply font-sans text-sm leading-relaxed text-stone-800;
+  }
+}
