@@ -1,0 +1,21 @@
+@layer components {
+  .input-atelier {
+    @apply w-full border border-stone-300 bg-white px-4 py-3 text-xs text-neutral-950 placeholder-stone-400 transition focus:border-neutral-950 focus:outline-none focus:ring-1 focus:ring-neutral-950;
+  }
+
+  .input-atelier-dark {
+    @apply w-full border border-stone-700 bg-neutral-900 px-4 py-3 text-xs text-stone-100 placeholder-stone-500 transition focus:border-amber-300 focus:outline-none focus:ring-1 focus:ring-amber-300;
+  }
+
+  .label-atelier {
+    @apply mb-2 block text-[11px] font-semibold uppercase tracking-[0.2em] text-stone-600;
+  }
+
+  .select-atelier {
+    @apply w-full appearance-none border border-stone-300 bg-white px-4 py-3 pr-10 text-xs text-neutral-950 focus:border-neutral-950 focus:outline-none;
+  }
+
+  .checkbox-atelier {
+    @apply h-4 w-4 border-stone-400 text-neutral-950 focus:ring-amber-400;
+  }
+}
