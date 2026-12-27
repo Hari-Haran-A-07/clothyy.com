@@ -1,0 +1,21 @@
+@layer components {
+  .nav-atelier-bar {
+    @apply sticky top-0 z-50 border-b border-stone-200/80 bg-stone-50/90 backdrop-blur-md;
+  }
+
+  .nav-atelier-link {
+    @apply relative text-xs font-medium uppercase tracking-[0.18em] text-stone-600 transition-colors duration-200 hover:text-neutral-950;
+  }
+
+  .nav-atelier-link-active {
+    @apply border-b border-neutral-950 pb-0.5 text-neutral-950;
+  }
+
+  .nav-mega-panel {
+    @apply absolute inset-x-0 top-full border-b border-stone-200 bg-stone-50/95 px-8 py-10 shadow-xl backdrop-blur-lg;
+  }
+
+  .breadcrumb-atelier-list {
+    @apply flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-stone-500;
+  }
+}
