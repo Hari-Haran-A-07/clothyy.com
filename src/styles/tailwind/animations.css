@@ -1,0 +1,34 @@
+@keyframes silkCurtainReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes atelierShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@layer utilities {
+  .animate-silk-reveal {
+    animation: silkCurtainReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  .skeleton-atelier {
+    @apply bg-gradient-to-r from-stone-200 via-stone-100 to-stone-200 bg-[length:200%_100%];
+    animation: atelierShimmer 1.8s infinite linear;
+  }
+
+  .hover-lift-couture {
+    @apply transition-transform duration-300 ease-out hover:-translate-y-1;
+  }
+}
